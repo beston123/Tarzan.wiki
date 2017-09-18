@@ -11,6 +11,7 @@ Tarzan取自电影《人猿泰山》的英文名，用于保证消息生产者�
 - server: 服务端，消息接受和代理发送，事务控制和事务状态回查
 - store: 服务端的数据存储
 - mq: 各类mq客户端，集成到应用
+- example: 测试案例和示例代码
 
 ## 原理
 分布式事务的三种实现方式，包括可靠事件模式、业务补偿模式、TCC模式。
@@ -35,11 +36,10 @@ Tarzan取自电影《人猿泰山》的英文名，用于保证消息生产者�
 可靠消息系统Tarzan数据流图
 ![数据流图](https://github.com/beston123/tevent/blob/master/doc/development/DataFlow.png)
 
-## 版本
-[更新日志...](https://github.com/beston123/Tarzan/blob/master/CHANGELOG.md)
-
-## 文旦
-[部署说明](https://github.com/beston123/Tarzan/blob/master/doc/install/INSTALLATION.MD)
+## 文档
+- [更新日志](https://github.com/beston123/Tarzan/blob/master/CHANGELOG.MD)
+- [开发指南](https://github.com/beston123/Tarzan/blob/master/GUIDE.MD)
+- [部署说明](https://github.com/beston123/Tarzan/blob/master/doc/install/INSTALLATION.MD)
 
 ## 建议
 若您有任何建议，可以通过QQ群或邮件反馈。
@@ -47,4 +47,3 @@ Tarzan取自电影《人猿泰山》的英文名，用于保证消息生产者�
 QQ群：668250402
 
 Email：beston@yeah.net
-
